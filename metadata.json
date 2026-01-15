@@ -1,0 +1,5 @@
+{
+  "name": "Hebrew Word-by-Word Reader",
+  "description": "A child-friendly interactive tool for practicing Hebrew reading, featuring word-by-word highlighting, navigation tracking, and reading speed statistics.",
+  "requestFramePermissions": []
+}
